@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+myenv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment files
+*.env
+.env.*
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# VSCode & IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+
+# Byte-compiled
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test and coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Data
+data/raw/*
+data/processed/*
+!data/.gitkeep
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Streamlit cache
+.streamlit/
